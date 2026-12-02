@@ -73,4 +73,3 @@ jobs:
           path: ${{ runner.temp }}/KedgyArchive/release/
           if-no-files-found: error
           retention-days: 7
-
