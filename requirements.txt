@@ -1,0 +1,4 @@
+openpyxl==3.1.5
+pypdf==6.21.4
+pywin32==311; sys_platform == 'win32'
+pyinstaller==6.17.0

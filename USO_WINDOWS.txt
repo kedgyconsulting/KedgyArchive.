@@ -1,0 +1,20 @@
+Kedgy Archive V1.0
+
+1. Extraer todo el ZIP descargado de GitHub Actions.
+2. Abrir KedgyArchive.exe. No necesita instalar Python ni herramientas adicionales.
+3. Seleccionar Excel masivo, origen PDF y destino (carpetas separadas).
+4. Seleccionar hoja, revisar columna Documento/Dcto_Prov y validar encabezados.
+5. Elegir uno o varios proveedores y, opcionalmente, reporte Excel.
+6. Procesar. Debe validarse el 100% de documentos antes de generar carátulas.
+7. Corregir incidencias y reprocesarlas; la auditoría vuelve a revisar todos los documentos.
+
+Los archivos se procesan localmente. No subir documentos financieros a GitHub.
+Las carátulas requieren Microsoft Excel de escritorio instalado y activado.
+No se requieren macros ni Acrobat.
+La ejecución de las pruebas ficticias del binario no reemplaza la comparación visual de las carátulas con el formato actual.
+No hay excepción a la validación del 100%.
+Si una política de TI bloquea el ejecutable, pedir autorización para ejecutarlo.
+No desactivar antivirus, SmartScreen ni políticas del equipo.
+No ejecutar como administrador: el programa no necesita elevación.
+El ejecutable no está firmado. La versión inicial requiere aceptación Windows/Excel antes de producción.
+Conservar las licencias de terceros y el archivo BUILD_INFO.json junto a la entrega.
