@@ -1,0 +1,2 @@
+Kedgy Archive V1.0
+Piloto Windows x64. Compilación en GitHub Actions sin documentos reales.
